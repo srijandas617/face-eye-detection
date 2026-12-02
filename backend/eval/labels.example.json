@@ -1,0 +1,20 @@
+{
+  "clips": [
+    {
+      "file": "glasses_look_left.webm",
+      "tags": ["glasses"],
+      "events": [
+        {
+          "type": "gaze_left",
+          "startMs": 3000,
+          "endMs": 7000
+        }
+      ]
+    },
+    {
+      "file": "honest_baseline_a.webm",
+      "tags": ["honest"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "interview-integrity",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n worker,api,web \"npm --workspace backend run dev:worker\" \"npm --workspace backend run dev:api\" \"npm --workspace frontend run dev\"",
+    "dev:app": "concurrently -k -n api,web \"npm --workspace backend run dev:api\" \"npm --workspace frontend run dev\"",
+    "dev:worker": "npm --workspace backend run dev:worker",
+    "dev:api": "npm --workspace backend run dev:api",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "build": "npm --workspace frontend run build",
+    "start": "npm --workspace backend run start",
+    "test": "npm --workspace backend run test:node",
+    "test:python": "npm --workspace backend run test:python"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

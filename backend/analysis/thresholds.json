@@ -1,0 +1,166 @@
+{
+  "face": {
+    "yunet_score_threshold": 0.7,
+    "min_face_area_ratio": 0.0025,
+    "partial_face_min_score": 0.85,
+    "detector_resize_max_width_px": 640,
+    "haar_scale_factor": 1.1,
+    "haar_min_neighbors": 5,
+    "haar_min_size_px": 36,
+    "haar_iou_dedup_threshold": 0.35,
+    "yunet_nms_threshold": 0.3,
+    "yunet_top_k": 20,
+    "minimum_face_count_for_multiple": 2,
+    "minimum_person_count_for_second_person": 2,
+    "landmark_max_faces": 5,
+    "landmarker_detection_confidence": 0.5,
+    "landmarker_presence_confidence": 0.5
+  },
+  "frame_quality": {
+    "resize_width_px": 160,
+    "minimum_brightness": 35,
+    "minimum_sharpness": 8,
+    "frame_edge_tolerance": 0.01,
+    "half_face_visible_max_fraction": 0.65,
+    "minimum_valid_face_landmarks": 3,
+    "face_near_edge_margin": 0.02
+  },
+  "gaze": {
+    "head_turn_degrees": 20,
+    "head_pitch_degrees": 25,
+    "head_tilt_degrees": 22,
+    "iris_zone_margin": 0.08,
+    "screen_margin": 0.04,
+    "blendshape_score_threshold": 0.25,
+    "camera_direction_distance": 0.12,
+    "minimum_agreement_votes": 2
+  },
+  "eye_quality": {
+    "glare_ratio_threshold": 0.15,
+    "glare_pixel_threshold": 240,
+    "glare_roi_padding_x_px": 4,
+    "glare_roi_padding_y_px": 6,
+    "minimum_eye_width_px": 24,
+    "ear_baseline_closed_ratio": 0.4,
+    "ear_fallback_closed_threshold": 0.15,
+    "minimum_eye_landmark_span_px": 1
+  },
+  "calibration": {
+    "ridge_lambda": 0.01,
+    "head_angle_scale_degrees": 30,
+    "maximum_screen_fit_error": 0.25,
+    "minimum_ear_baseline_samples": 5
+  },
+  "objects": {
+    "score_threshold": 0.5,
+    "maximum_results": 20
+  },
+  "runtime": {
+    "sample_interval_ms": 200,
+    "maximum_samples": 6000,
+    "ui_signal_interval_ms": 1000,
+    "fallback_video_fps": 30
+  },
+  "temporal": {
+    "session_gap_sample_multiplier": 1.5,
+    "maximum_session_gap_ms": 1000,
+    "head_movement_delta_degrees": 15,
+    "head_movement_window_ms": 5000,
+    "frequent_head_movement_minimum_changes": 4,
+    "blink_window_ms": 60000,
+    "eye_state_window_ms": 60000,
+    "eye_metrics_start_after_ms": 10000
+  },
+  "rules": {
+    "no_face_visible": {
+      "duration_ms": 2000,
+      "gap_ms": 0,
+      "cooldown_ms": 0
+    },
+    "partial_face_visible": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "multiple_faces": {
+      "duration_ms": 2000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "second_person_suspected": {
+      "duration_ms": 2000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "object_detected": {
+      "duration_ms": 1000,
+      "gap_ms": 0,
+      "cooldown_ms": 0
+    },
+    "head_turned_left": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "head_turned_right": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "head_looked_up": {
+      "duration_ms": 1000,
+      "gap_ms": 0,
+      "cooldown_ms": 0
+    },
+    "head_looked_down": {
+      "duration_ms": 1000,
+      "gap_ms": 0,
+      "cooldown_ms": 0
+    },
+    "head_tilt": {
+      "duration_ms": 1000,
+      "gap_ms": 0,
+      "cooldown_ms": 0
+    },
+    "gaze_left": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "gaze_right": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "gaze_up": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "gaze_down": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "eyes_off_screen": {
+      "duration_ms": 1000,
+      "gap_ms": 300,
+      "cooldown_ms": 0
+    },
+    "looking_away": {
+      "duration_ms": 2000,
+      "gap_ms": 300,
+      "cooldown_ms": 5000
+    },
+    "eyes_closed": {
+      "duration_ms": 1500,
+      "gap_ms": 0,
+      "cooldown_ms": 0
+    },
+    "frequent_head_movement": {
+      "duration_ms": 1000,
+      "gap_ms": 0,
+      "cooldown_ms": 5000
+    }
+  }
+}

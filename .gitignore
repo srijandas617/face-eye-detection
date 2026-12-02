@@ -1,0 +1,20 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.venv/
+**/.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+storage/*
+!storage/.gitkeep
+backend/eval/clips/*
+!backend/eval/clips/.gitkeep
+backend/eval/results/*
+!backend/eval/results/.gitkeep
+
+# PlanViewer — local plan database written by the extension; never commit it.
+.planviewer/

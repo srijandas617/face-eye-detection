@@ -1,0 +1,17 @@
+{
+  "name": "@interview-integrity/backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:api": "node server/index.js",
+    "dev:worker": "python -m uvicorn analysis.app:app --reload --port 8000",
+    "start": "node server/index.js",
+    "test:node": "node --test tests/*.test.js",
+    "test:python": "python -m unittest discover tests",
+    "evaluate": "python tools/evaluate.py"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
